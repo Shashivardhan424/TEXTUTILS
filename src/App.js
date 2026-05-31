@@ -25,7 +25,7 @@ function App() {
   }
   return (
     <>
-     <Router>
+     <Router basename={process.env.PUBLIC_URL}>
         <Navbar mode={mode} toggleMode={toggleMode} />
         <Routes>
           <Route exact path="/about" element={<About />} />
